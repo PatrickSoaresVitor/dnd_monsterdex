@@ -104,6 +104,9 @@ Depois, no Firebase Console, ative:
 
 Authentication > Método de login > E-mail/senha
 
+## Link do app WEB
+
+https://patricksoaresvitor.github.io/dnd_monsterdex/
 
 ## Autor
 
