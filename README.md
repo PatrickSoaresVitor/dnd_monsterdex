@@ -72,7 +72,7 @@ Interface do Usuário → Pages/Widgets → Services → API D&D 5e/Firebase Aut
 
 Clone o repositório:
 
-git clone LINK_DO_REPOSITORIO
+git clone https://github.com/PatrickSoaresVitor/dnd_monsterdex.git
 
 Entre na pasta do projeto:
 
@@ -104,16 +104,6 @@ Depois, no Firebase Console, ative:
 
 Authentication > Método de login > E-mail/senha
 
-## Prints da aplicação
-
-- Tela de Login
-- Tela de Cadastro
-- Tela de Lista de Monstros
-- Tela de Detalhes do Monstro
-
-## Link para APK ou versão Web
-
-LINK_DO_APK_OU_WEB
 
 ## Autor
 
