@@ -108,6 +108,28 @@ Authentication > Método de login > E-mail/senha
 
 https://patricksoaresvitor.github.io/dnd_monsterdex/
 
+## Prints da aplicação
+
+### Tela de Login
+
+assets login.png
+
+### Tela de Cadastro
+
+assets register.png
+
+### Tela de Lista de Monstros
+
+assets bestiario.png
+
+### Tela de Detalhes do Monstro
+
+assets dados.png
+
+### Tela de pesquisa
+
+assets pesquisa.png
+
 ## Autor
 
 Patrick Soares Vitor
